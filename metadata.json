@@ -1,0 +1,8 @@
+{
+  "name": "LuxeEstate AI",
+  "description": "Next-generation real estate platform powered by Gemini AI, featuring smart search, renovation visualization, and live market insights.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
